@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Waste Studio — Handcrafted from Upcycled Materials in Beirut</title>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div id="root"></div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script src="data.js?v=3"></script>
+<script type="text/babel" src="components.jsx?v=3"></script>
+<script type="text/babel" src="home.jsx?v=3"></script>
+<script type="text/babel" src="shop.jsx?v=3"></script>
+<script type="text/babel" src="product.jsx?v=3"></script>
+<script type="text/babel" src="pages.jsx?v=3"></script>
+
+<script type="text/babel" data-presets="react">
+const { useState: useStateApp, useEffect: useEffectApp } = React;
+
+const TWEAKS = /*EDITMODE-BEGIN*/{
+  "accentColor": "#E8001C",
+  "heroVariant": "editorial",
+  "cardDensity": "generous",
+  "showMarquee": true
+}/*EDITMODE-END*/;
+
+function App(){
+  const [route, setRoute] = useStateApp(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem('ws-route'));
+      return saved || { page:'home' };
+    } catch(e){ return { page:'home' }; }
+  });
+  const [cart, setCart] = useStateApp(()=>{ try{return JSON.parse(localStorage.getItem('ws-cart'))||[];}catch(e){return [];} });
+  const [wishlist, setWishlist] = useStateApp(()=>{ try{return JSON.parse(localStorage.getItem('ws-wish'))||[];}catch(e){return [];} });
+  const [cartOpen, setCartOpen] = useStateApp(false);
+  const [toast, setToast] = useStateApp('');
+  const [tweaks, setTweaks] = useStateApp(TWEAKS);
+  const [tweaksOpen, setTweaksOpen] = useStateApp(false);
+
+  useEffectApp(()=>{ localStorage.setItem('ws-route', JSON.stringify(route)); window.scrollTo(0,0); },[route]);
+  useEffectApp(()=>{ localStorage.setItem('ws-cart', JSON.stringify(cart)); },[cart]);
+  useEffectApp(()=>{ localStorage.setItem('ws-wish', JSON.stringify(wishlist)); },[wishlist]);
+
+  // Tweaks editor protocol
+  useEffectApp(()=>{
+    const onMsg = (e)=>{
+      if(!e.data) return;
+      if(e.data.type==='__activate_edit_mode') setTweaksOpen(true);
+      if(e.data.type==='__deactivate_edit_mode') setTweaksOpen(false);
+    };
+    window.addEventListener('message', onMsg);
+    window.parent.postMessage({type:'__edit_mode_available'},'*');
+    return ()=>window.removeEventListener('message', onMsg);
+  },[]);
+
+  // Apply accent color live
+  useEffectApp(()=>{
+    document.documentElement.style.setProperty('--red', tweaks.accentColor || '#E8001C');
+  },[tweaks.accentColor]);
+
+  const go = (page, param) => setRoute({ page, param });
+
+  const toggleWish = (id) => {
+    setWishlist(wishlist.includes(id) ? wishlist.filter(x=>x!==id) : [...wishlist, id]);
+    setToast(wishlist.includes(id) ? 'Removed from wishlist' : 'Added to wishlist');
+    setTimeout(()=>setToast(''), 1800);
+  };
+
+  const addToCart = (item) => {
+    const existing = cart.findIndex(c=>c.id===item.id && c.color===item.color && c.size===item.size);
+    if (existing>=0) {
+      const c=[...cart]; c[existing].qty += item.qty; setCart(c);
+    } else setCart([...cart, item]);
+    setToast('Added to bag');
+    setCartOpen(true);
+    setTimeout(()=>setToast(''), 1800);
+  };
+
+  const updateTweak = (k,v) => {
+    const next = {...tweaks, [k]:v};
+    setTweaks(next);
+    window.parent.postMessage({type:'__edit_mode_set_keys', edits:{[k]:v}},'*');
+  };
+
+  let body;
+  if (route.page==='home')    body = <HomePage go={go} wishlist={wishlist} toggleWish={toggleWish} addToCart={addToCart}/>;
+  else if (route.page==='shop')    body = <ShopPage go={go} wishlist={wishlist} toggleWish={toggleWish} initialCat={route.param}/>;
+  else if (route.page==='product') body = <ProductPage id={route.param} go={go} addToCart={addToCart} wishlist={wishlist} toggleWish={toggleWish}/>;
+  else if (route.page==='about')   body = <AboutPage go={go}/>;
+  else if (route.page==='contact') body = <ContactPage go={go}/>;
+
+  return (
+    <div data-screen-label={route.page}>
+      <Header route={route} go={go} cart={cart} openCart={()=>setCartOpen(true)} wishlist={wishlist}/>
+      {body}
+      <Footer go={go}/>
+      <CartDrawer open={cartOpen} onClose={()=>setCartOpen(false)} cart={cart} setCart={setCart} go={go}/>
+
+      <div className={`toast ${toast?'on':''}`}>{toast}</div>
+
+      <div className={`tweaks ${tweaksOpen?'on':''}`}>
+        <h5>Tweaks <button onClick={()=>setTweaksOpen(false)}>×</button></h5>
+        <div className="tweaks-row">
+          <label>Accent Color</label>
+          <div className="opts">
+            {[['#E8001C','Red'],['#111111','Black'],['#5a6638','Olive'],['#2a4266','Indigo']].map(([c,n])=>
+              <button key={c} className={tweaks.accentColor===c?'on':''} onClick={()=>updateTweak('accentColor',c)}
+                style={{padding:'4px 10px',display:'flex',alignItems:'center',gap:6}}>
+                <span style={{width:10,height:10,background:c,display:'inline-block'}}/>{n}
+              </button>
+            )}
+          </div>
+        </div>
+        <div className="tweaks-row">
+          <label>Card Density</label>
+          <div className="opts">
+            {['generous','compact'].map(v=>
+              <button key={v} className={tweaks.cardDensity===v?'on':''} onClick={()=>updateTweak('cardDensity',v)}>{v}</button>
+            )}
+          </div>
+        </div>
+        <div className="tweaks-row">
+          <label>Marquee</label>
+          <div className="opts">
+            {[[true,'On'],[false,'Off']].map(([v,l])=>
+              <button key={l} className={tweaks.showMarquee===v?'on':''} onClick={()=>updateTweak('showMarquee',v)}>{l}</button>
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+</body>
+</html>
