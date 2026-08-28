@@ -37,9 +37,9 @@ The two logos also share one palette — Sika yellow + Sika red — so the film 
 > **العزل الغلط بيكلّفك مرتين.**
 
 **VO:**
-- **AR:** «كل شتوية، نفس القصة.»
-- **Franco:** *Kell shetwiyye, nafs el ossa.*
-- **EN:** "Every winter, same story."
+- **AR:** «سقفك عم ينزّ، وإنت عاملتو عزل من سنة؟ ما تلوم المعلّم.»
+- **Franco:** *Sa2fak 3am ynazz, w enta 3amelto 3azel men sene? Ma tloum el m3allem.*
+- **EN:** "Your ceiling is leaking, and you waterproofed it a year ago? Don't blame the contractor."
 
 ---
 
@@ -48,9 +48,9 @@ The two logos also share one palette — Sika yellow + Sika red — so the film 
 **VISUAL:** Quick montage, 3 shots, ~2s each — a bucket under a leak; a tiled floor with hollow, lifting tiles; a hand pushing at cracked, blackened grout between tiles.
 
 **VO:**
-- **AR:** «بتصلّح، بترجع تتشقّق. بتزيّق بلاط، بيفرغ. المشكلة مش بالشغل — المشكلة بالمادة يلي عم تنحطّ.»
-- **Franco:** *Btsalleh, btirja3 titshakkak. Btzayye2 blat, byifragh. El mishkle mish bil shighel — el mishkle bil madde yalli 3am tinhat.*
-- **EN:** "You fix it, it cracks again. You lay tile, it goes hollow. The problem isn't the labour — it's the material going in."
+- **AR:** «لوم المادة يلي انحطّت. المادة الرخيصة بتخلّيك تدفع مرتين. مرة لتعملا، ومرة لتصلّحا.»
+- **Franco:** *Loum el madde yalli n7attet. El madde el rekhise btkhallik tedfa3 marrtein. Marra la ta3mela, w marra la tsall7a.*
+- **EN:** "Blame the material that went in. Cheap material makes you pay twice. Once to put it in, once to fix it."
 
 **SUPER (0:08):**
 > **المادة الرخيصة أغلى شي.**
@@ -160,8 +160,8 @@ Same footage, same VO takes — just tighter. Use this as the paid-media / cold-
 
 | Time | Scene | VO (Franco) | Key SUPER |
 |---|---|---|---|
-| 0:00–0:03 | Ceiling leak CU + drip SFX | *Kell shetwiyye, nafs el ossa.* | العزل الغلط بيكلّفك مرتين. |
-| 0:03–0:07 | Hollow tile / cracked grout | *El mishkle mish bil shighel — el mishkle bil madde.* | المادة الرخيصة أغلى شي. |
+| 0:00–0:03 | Ceiling leak CU + drip SFX | *Sa2fak 3am ynazz, w enta 3amelto 3azel men sene? Ma tloum el m3allem.* | العزل الغلط بيكلّفك مرتين. |
+| 0:03–0:07 | Hollow tile / cracked grout | *Loum el madde yalli n7attet. Btkhallik tedfa3 marrtein.* | المادة الرخيصة أغلى شي. |
 | 0:07–0:13 | Sika shelf push-in + shopfront | *Nehna TrustSpot — akhdin wakalet Sika bi Kesrwan. Sika: sharke Swissriyye, mawad bina2 min aktar min miyyet sene.* | TrustSpot — الوكيل المعتمد لـ SIKA بكسروان |
 | 0:13–0:21 | Job-site montage (shots 1,2,4) | *W mish bass menbi3 — mnishtighil. 3azel, tabliit, PVC, aluminium.* | عزل · تبليط · PVC · ألمنيوم |
 | 0:21–0:26 | Handshake + guarantee card | *Shighelna w bda3etna makfoulin 3ashar snin.* | ١٠ سنين كفالة — عالشغل وعالبضاعة |
