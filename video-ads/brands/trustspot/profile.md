@@ -63,6 +63,7 @@ Unpinned — script stage only. To be researched against `references/model-matri
 - Loudness −14 LUFS, peak ≤ −1 dBTP.
 - Render tool: TBD at build time.
 - Naming: `trustspot-<slug>-v<N>.mp4` — bump N, never overwrite.
+- **Duration ceiling: 40s** (client-set). VO budget 77 words / ~35s at 2.2 w/s, leaving ~5s of non-speech. A 20s cutdown ships alongside.
 
 ## 7. Inventory
 Nothing yet. Client has supplied: TrustSpot logo artwork (yellow/red/black, hard hat + gear + buildings, carries `Trustspot.lb@gmail.com` and a WhatsApp icon with `+961 70 10 74 75`), and a Sika "BUILDING TRUST" logo card.

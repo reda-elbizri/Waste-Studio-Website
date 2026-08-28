@@ -2,9 +2,9 @@
 
 **Client:** TrustSpot (Trustspot.lb@gmail.com)
 **Format:** Vertical 9:16 — Instagram Reels / TikTok / WhatsApp Status
-**Primary cut:** 60s · **Cutdown:** 30s (included below)
+**Primary cut:** 40s (~35s VO + 5s of non-speech) · **Cutdown:** 20s (included below)
 **Language:** Lebanese Arabic VO · Arabic on-screen text · Latin/English only for numbers, brand names and the CTA
-> **The VO is locked in `scripts/trustspot-sika-v1.md`** — that file is the source of truth for every spoken word and its claims audit. This document covers the visual treatment, shot list and production notes only.
+> **The VO is locked in `scripts/trustspot-sika-v2.md`** — that file is the source of truth for every spoken word and its claims audit. This document covers the visual treatment, shot list and production notes only.
 
 **Objective:** Position TrustSpot as the **official Sika dealer in Kesrwan** *and* the contractor that applies the material — backed by a 10-year guarantee — and drive calls/WhatsApp.
 
@@ -29,7 +29,7 @@ The two logos also share one palette — Sika yellow + Sika red — so the film 
 
 ---
 
-### SCENE 1 — THE HOOK (0:00 – 0:04)
+### SCENE 1 — THE HOOK (0:00 – 0:03)
 
 **VISUAL:** Hard cut, no logo, no intro. Extreme close-up: a **damp stain blooming on a bedroom ceiling**, paint bubbling and flaking. Pull focus. Then a fast cut: a **cracked rooftop slab** with a puddle sitting in it after rain.
 
@@ -45,21 +45,21 @@ The two logos also share one palette — Sika yellow + Sika red — so the film 
 
 ---
 
-### SCENE 2 — THE PROBLEM (0:04 – 0:10)
+### SCENE 2 — THE PROBLEM (0:03 – 0:09)
 
 **VISUAL:** Quick montage, 3 shots, ~2s each — a bucket under a leak; a tiled floor with hollow, lifting tiles; a hand pushing at cracked, blackened grout between tiles.
 
 **VO:**
-- **AR:** «بتصلّح، بترجع تتشقّق. بتزيّق بلاط، بيفرغ. المشكلة مش بالشغل. المشكلة بالمادة يلي عم تنحطّ.»
-- **Franco:** *Btsalle7, btirja3 tetsha22a2. Btzayye2 blat, byifragh. El mishkle mish bil shighel. El mishkle bil madde yalli 3am tinhatt.*
-- **EN:** "You fix it, it cracks again. You lay tile, it goes hollow. The problem isn't the labour. The problem is the material going in."
+- **AR:** «بتصلّح، بترجع تتشقّق. المشكلة مش بالشغل، المشكلة بالمادة.»
+- **Franco:** *Btsalle7, btirja3 tetsha22a2. El mishkle mish bil shighel, el mishkle bil madde.*
+- **EN:** "You fix it, it cracks again. The problem isn't the labour, it's the material."
 
-**SUPER (0:08):**
+**SUPER:**
 > **المادة الرخيصة أغلى شي.**
 
 ---
 
-### SCENE 3 — TURN: ENTER SIKA (0:10 – 0:20)
+### SCENE 3 — TURN: ENTER SIKA (0:09 – 0:13)
 
 **VISUAL:** **Tone flip.** Everything gets brighter and cleaner. Slow, deliberate shots on the shop shelves: rows of Sika buckets and bags, the red triangle repeating down the aisle. A hand lifts one pail into frame — the Sika logo lands dead centre.
 Then a 2s graphic beat: a simple animated map pin — **Switzerland 🇨🇭 → Lebanon** — over Sika-yellow.
@@ -68,16 +68,18 @@ Then a 2s graphic beat: a simple animated map pin — **Switzerland 🇨🇭 →
 
 **SUPER:**
 > **SIKA — سويسرية. عالمية.**
+> *(then, over the shelf shots — the product list is now TEXT, not VO:)*
+> **تلزيق بلاط · بويا للعزل · روبة**
 > *(Sika logo lockup, then:)* **BUILDING TRUST**
 
 **VO:**
-- **AR:** «سيكا شركة سويسرية عالمية، بتعمل مواد بناء. تلزيق بلاط، بويا للعزل، روبة، وغيرا.»
-- **Franco:** *Sika shirke Swissriyye 3alamiyye, bti3mol mawad bina. Talzee2 blat, boya lal 3azel, rouba, w ghera.*
-- **EN:** "Sika is a Swiss global company that makes construction materials. Tile adhesive, waterproofing coating, grout, and the rest."
+- **AR:** «سيكا شركة سويسرية عالمية لمواد البنا.»
+- **Franco:** *Sika shirke Swissriyye 3alamiyye lal mawad el bina.*
+- **EN:** "Sika is a Swiss global construction-materials company."
 
 ---
 
-### SCENE 4 — THE REVEAL: TRUSTSPOT (0:20 – 0:27)
+### SCENE 4 — THE REVEAL: TRUSTSPOT (0:13 – 0:16)
 
 **VISUAL:** Push-in on the TrustSpot shopfront in Sarba, then step inside. A staff member in a TrustSpot polo hands a customer a Sika pail across the counter — real transaction, real eye contact.
 **TrustSpot logo animates in**, hard-hat/gear mark first, wordmark second.
@@ -87,38 +89,38 @@ Then a 2s graphic beat: a simple animated map pin — **Switzerland 🇨🇭 →
 > **الوكيل المعتمد لـ SIKA بكسروان**
 
 **VO:**
-- **AR:** «هون بيجي دورنا. نحنا TrustSpot — آخدين وكالة سيكا بكسروان.»
-- **Franco:** *Hon byiji dawrna. Nehna TrustSpot — akhdin wakalet Sika bi Kesrwan.*
-- **EN:** "That's where we come in. We're TrustSpot — we hold the Sika agency in Kesrwan."
+- **AR:** «نحنا TrustSpot، آخدين وكالة سيكا بكسروان.»
+- **Franco:** *Ne7na TrustSpot, akhdin wkelet Sika bi Kesrwan.*
+- **EN:** "We're TrustSpot, we hold the Sika agency in Kesrwan."
 
 ---
 
-### SCENE 5 — THE DIFFERENTIATOR (0:27 – 0:42) ⭐ *the heart of the ad*
+### SCENE 5 — THE DIFFERENTIATOR (0:16 – 0:27) ⭐ *the heart of the ad*
 
 **VISUAL:** Hard cut from the clean shop to **the job site**. This is the section that must be shot on real sites, hand-held, gritty, with real crew:
 
 | # | Shot | Duration |
 |---|---|---|
-| 1 | Roller loaded with Sika waterproofing coating, laying a wet band across a rooftop — Sika pail sharp in the foreground | 2.5s |
-| 2 | Notched trowel combing Sika adhesive; a large tile pressed down and tapped level | 2.5s |
-| 3 | Grout float sweeping Sika grout diagonally across a joint; a sponge wiping it clean to a crisp line | 2.5s |
-| 4 | PVC / aluminum work — a frame lifted, squared, drilled and set | 2.5s |
+| 1 | Roller loaded with Sika waterproofing coating, laying a wet band across a rooftop, Sika pail sharp in the foreground | 2s |
+| 2 | Notched trowel combing Sika adhesive; a large tile pressed down and tapped level | 2s |
+| 3 | Grout float sweeping Sika grout diagonally across a joint; a sponge wiping it clean to a crisp line | 2s |
+| 4 | PVC / aluminum work: a frame lifted, squared, drilled and set | 2s |
 | 5 | Wide crane-up or drone-rise off a finished rooftop at golden hour, the crew small in frame | 3s |
 
 **SUPER (each title snaps in on a beat, Sika-yellow, one per shot):**
 > **عزل** · **تبليط** · **روبة** · **PVC** · **ألمنيوم**
 
 **VO:**
-- **AR:** «بس نحنا مش بس منبيع البضاعة. نحنا منشتغلها. عزل، تبليط، PVC، ألمنيوم — تقريباً كل شي بالبنا، من الأساس لآخر لمسة. نفس الإيد يلي بتبيعك المادة، هيّي يلي بتركّبلك ياها.»
-- **Franco:** *Bass nehna mish bass menbi3 el bda3a. Nehna mnishtighla. 3azel, tabliit, PVC, aluminium — ta2riban kell shi bil bina, min el asas la akher lamse. Nafs el iid yalli btbi3ak el madde, hiyye yalli btrakkeblak yeha.*
-- **EN:** "But we don't just sell the material. We install it. Waterproofing, tiling, PVC, aluminum — basically everything in construction, from the foundation to the last detail. The same hand that sells you the material is the hand that puts it in."
+- **AR:** «بس نحنا مش بس منبيع. نحنا منشتغل. عزل، تبليط، PVC، ألمنيوم. نفس الإيد يلي بتبيعك المادة، هيّي يلي بتركّبلك ياها.»
+- **Franco:** *Bass ne7na mish bass menbi3. Ne7na mnishtighel. 3azel, tabliit, PVC, aluminium. Nafs el iid yalli btbi3ak el madde, hiyye yalli btrakkiblak yeha.*
+- **EN:** "But we don't just sell. We work. Waterproofing, tiling, PVC, aluminum. The same hand that sells you the material is the hand that puts it in."
 
-**SUPER (0:40, holds over the wide):**
+**SUPER (holds over the wide):**
 > **منبيع… ومنشتغل.**
 
 ---
 
-### SCENE 6 — THE GUARANTEE (0:42 – 0:50)
+### SCENE 6 — THE GUARANTEE (0:27 – 0:31)
 
 **VISUAL:** Music drops to almost nothing. Slow, locked-off close-up: a **handshake** between the TrustSpot foreman and a homeowner on a finished rooftop. Then a big, clean full-frame graphic — black ground, Sika-yellow numerals.
 
@@ -135,11 +137,11 @@ Then a 2s graphic beat: a simple animated map pin — **Switzerland 🇨🇭 →
 
 ---
 
-### SCENE 7 — CTA · WHATSAPP (0:38 – 0:50)
+### SCENE 7 — CTA · WHATSAPP + END CARD (0:31 – 0:40)
 
 **VISUAL:** Golden-hour exterior of the shop in Sarba — sign lit, door open, a van with the TrustSpot logo parked outside. Slow push in. Resolve to a full-frame end card: black background, **TrustSpot logo top**, **"Authorized Dealer" + Sika logo bottom**, contact block centred.
 
-**SUPER (end card — hold a full 5 seconds, this is the money frame; keep the whole block in the MIDDLE band, Meta covers top ~14% / bottom ~35%):**
+**SUPER (end card — hold from 0:31 to the end, ~9 seconds, this is the money frame; keep the whole block in the MIDDLE band, Meta covers top ~14% / bottom ~35%):**
 > *(WhatsApp mark, large)* **بعتلنا مسج**
 > **70 10 74 75**
 > 📍 **صربا، فوق ساحة صربا، كسروان**
@@ -149,29 +151,29 @@ Then a 2s graphic beat: a simple animated map pin — **Switzerland 🇨🇭 →
 ⚠️ **Do not double the WhatsApp mark or the number.** The supplied TrustSpot logo artwork already carries a WhatsApp icon and `+961 70 10 74 75` baked in. Either crop the logo to the emblem and let the card draw the mark and number (above), or show the full supplied logo and draw no CTA overlay at all. Never both — see `profile.md` §7.
 
 **VO:**
-- **AR:** «بعتلنا مسج عالواتساب. سبعين، عشرة، أربعة وسبعين، خمسة وسبعين. أو مرقوا علينا بصربا، فوق ساحة صربا. TrustSpot. منبني بثقة.»
-- **Franco:** *Ba3atlna message 3al WhatsApp. Sab3in, 3ashra, arb3a w sab3in, khamse w sab3in. Aw mer2o 3layna bi Sarba, fo2 se7et Sarba. TrustSpot. Mnibne bi si2a.*
-- **EN:** "Send us a message on WhatsApp. Seventy, ten, seventy-four, seventy-five. Or come see us in Sarba, above Sarba square. TrustSpot, we build with trust."
+- **AR:** «بعتلنا مسج عالواتساب. سبعين، عشرة، أربعة وسبعين، خمسة وسبعين. TrustSpot. منبني بثقة.»
+- **Franco:** *Ba3atlna message 3al WhatsApp. Sab3in, 3ashra, arb3a w sab3in, khamse w sab3in. TrustSpot. Mnibne bi si2a.*
+- **EN:** "Send us a message on WhatsApp. Seventy, ten, seventy-four, seventy-five. TrustSpot, we build with trust."
 
-**FINAL SUPER (0:58, snaps on after the logo settles):**
+**FINAL SUPER (snaps on after the logo settles):**
 > **الثقة إلها عنوان.**
 
 ---
 
-## 3. The 30-second cutdown
+## 3. The 20-second cutdown
 
-Same footage, same VO takes — just tighter. Use this as the paid-media / cold-audience cut; run the 60s organically.
+Same footage, same VO takes, tighter. Use this as the cold-audience paid cut; run the 40s as the main.
 
 | Time | Scene | VO (Franco) | Key SUPER |
 |---|---|---|---|
-| 0:00–0:03 | Ceiling leak CU + drip SFX | *Kell shetwiyye, nafs el 2essa.* | العزل الغلط بيكلّفك مرتين. |
-| 0:03–0:07 | Hollow tile / cracked grout | *Loum el madde yalli n7attet. Btkhallik tedfa3 marrtein.* | المادة الرخيصة أغلى شي. |
-| 0:07–0:13 | Sika shelf push-in + shopfront | *Nehna TrustSpot — akhdin wakalet Sika bi Kesrwan. Sika: sharke Swissriyye, mawad bina2 min aktar min miyyet sene.* | TrustSpot — الوكيل المعتمد لـ SIKA بكسروان |
-| 0:13–0:21 | Job-site montage (shots 1,2,4) | *W mish bass menbi3 — mnishtighil. 3azel, tabliit, PVC, aluminium.* | عزل · تبليط · PVC · ألمنيوم |
-| 0:21–0:26 | Handshake + guarantee card | *Shighelna w bda3etna makfoulin 3ashar snin.* | ١٠ سنين كفالة عالشغل وعالبضاعة |
-| 0:26–0:30 | End card | *Ba3atlna message 3al WhatsApp. Sab3in, 3ashra, arb3a w sab3in, khamse w sab3in.* | Full contact block |
+| 0:00–0:03 | Ceiling leak CU + drip SFX | *Kell shetwiyye, nafs el 2essa.* | العزل الغلط بيكلّفك مرتين |
+| 0:03–0:07 | Hollow tile / cracked grout | *El mishkle mish bil shighel, el mishkle bil madde.* | المادة الرخيصة أغلى شي |
+| 0:07–0:11 | Shelf push-in into shopfront | *Ne7na TrustSpot, akhdin wkelet Sika bi Kesrwan.* | الوكيل المعتمد لـ SIKA بكسروان |
+| 0:11–0:15 | Job-site montage (shots 1, 2, 4) | *Mish bass menbi3, mnishtighel. 3azel, tabliit, PVC, aluminium.* | عزل · تبليط · PVC · ألمنيوم |
+| 0:15–0:17 | Guarantee card | *Makfoulin 3ashar snin.* | ١٠ سنين كفالة |
+| 0:17–0:20 | End card | *Ba3atlna message 3al WhatsApp.* | WhatsApp mark + 70 10 74 75 |
 
----
+~44 words ≈ 20s. The differentiator survives; the "same hand" line does not fit and is the accepted loss at this length.
 
 ## 4. Shot list for the film day
 
@@ -213,7 +215,7 @@ Shoot in this order — shop first while the light is flat, site work through th
 
 **Captions.** Burn in Arabic captions for the whole VO — most of this will be watched muted on the first pass. Franco/Latin captions are **not** needed on screen; they're in this document for the voice artist only.
 
-**Music.** Percussive, low-end-forward, no vocals. It has to duck out almost completely at 0:42 for the guarantee beat — that silence is what makes the 10 years land.
+**Music.** Percussive, low-end-forward, no vocals. It has to duck out almost completely at 0:27 for the guarantee beat — that silence is what makes the 10 years land.
 
 **Aspect.** Shoot 4K 16:9 with a 9:16 safe-frame in mind, so the same coverage can be reframed for a landscape/YouTube version later without a reshoot.
 
