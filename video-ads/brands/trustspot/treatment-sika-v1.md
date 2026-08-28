@@ -4,6 +4,8 @@
 **Format:** Vertical 9:16 — Instagram Reels / TikTok / WhatsApp Status
 **Primary cut:** 60s · **Cutdown:** 30s (included below)
 **Language:** Lebanese Arabic VO · Arabic on-screen text · Latin/English only for numbers, brand names and the CTA
+> **The VO is locked in `scripts/trustspot-sika-v1.md`** — that file is the source of truth for every spoken word and its claims audit. This document covers the visual treatment, shot list and production notes only.
+
 **Objective:** Position TrustSpot as the **official Sika dealer in Kesrwan** *and* the contractor that applies the material — backed by a 10-year guarantee — and drive calls/WhatsApp.
 
 ---
@@ -37,9 +39,9 @@ The two logos also share one palette — Sika yellow + Sika red — so the film 
 > **العزل الغلط بيكلّفك مرتين.**
 
 **VO:**
-- **AR:** «سقفك عم ينزّ، وإنت عاملتو عزل من سنة؟ ما تلوم المعلّم.»
-- **Franco:** *Sa2fak 3am ynazz, w enta 3amelto 3azel men sene? Ma tloum el m3allem.*
-- **EN:** "Your ceiling is leaking, and you waterproofed it a year ago? Don't blame the contractor."
+- **AR:** «كل شتوية، نفس القصة.»
+- **Franco:** *Kell shetwiyye, nafs el 2essa.*
+- **EN:** "Every winter, same story."
 
 ---
 
@@ -48,9 +50,9 @@ The two logos also share one palette — Sika yellow + Sika red — so the film 
 **VISUAL:** Quick montage, 3 shots, ~2s each — a bucket under a leak; a tiled floor with hollow, lifting tiles; a hand pushing at cracked, blackened grout between tiles.
 
 **VO:**
-- **AR:** «لوم المادة يلي انحطّت. المادة الرخيصة بتخلّيك تدفع مرتين. مرة لتعملا، ومرة لتصلّحا.»
-- **Franco:** *Loum el madde yalli n7attet. El madde el rekhise btkhallik tedfa3 marrtein. Marra la ta3mela, w marra la tsall7a.*
-- **EN:** "Blame the material that went in. Cheap material makes you pay twice. Once to put it in, once to fix it."
+- **AR:** «بتصلّح، بترجع تتشقّق. بتزيّق بلاط، بيفرغ. المشكلة مش بالشغل. المشكلة بالمادة يلي عم تنحطّ.»
+- **Franco:** *Btsalle7, btirja3 tetsha22a2. Btzayye2 blat, byifragh. El mishkle mish bil shighel. El mishkle bil madde yalli 3am tinhatt.*
+- **EN:** "You fix it, it cracks again. You lay tile, it goes hollow. The problem isn't the labour. The problem is the material going in."
 
 **SUPER (0:08):**
 > **المادة الرخيصة أغلى شي.**
@@ -65,13 +67,13 @@ Then a 2s graphic beat: a simple animated map pin — **Switzerland 🇨🇭 →
 **SFX:** Music enters here — driving, percussive, confident. Low end.
 
 **SUPER:**
-> **SIKA — سويسرية. عالمية. من ١٩١٠.**
+> **SIKA — سويسرية. عالمية.**
 > *(Sika logo lockup, then:)* **BUILDING TRUST**
 
 **VO:**
-- **AR:** «سيكا شركة سويسرية عالمية، عم تصنّع مواد بناء من أكتر من مية سنة. تلزيق بلاط، بويا للعزل، روبة، مواد ترميم — يلي بيعتمدوا عليها بأكبر المشاريع بالعالم.»
-- **Franco:** *Sika sharke Swissriyye 3alamiyye, 3am tsanne3 mawad bina2 min aktar min miyyet sene. Talzee2 blat, boya lal 3azel, rouba, mawad tarmim — yalli bye3tmdo 3layha b akbar el mashari3 bil 3alam.*
-- **EN:** "Sika is a Swiss global company that has been making construction materials for over a hundred years. Tile adhesive, waterproofing coatings, grout, repair mortars — the products the world's biggest projects are built on."
+- **AR:** «سيكا شركة سويسرية عالمية، بتعمل مواد بناء. تلزيق بلاط، بويا للعزل، روبة، وغيرا.»
+- **Franco:** *Sika shirke Swissriyye 3alamiyye, bti3mol mawad bina. Talzee2 blat, boya lal 3azel, rouba, w ghera.*
+- **EN:** "Sika is a Swiss global company that makes construction materials. Tile adhesive, waterproofing coating, grout, and the rest."
 
 ---
 
@@ -127,27 +129,29 @@ Then a 2s graphic beat: a simple animated map pin — **Switzerland 🇨🇭 →
 > **عالشغل وعالبضاعة**
 
 **VO:**
-- **AR:** «وشغلنا وبضاعتنا مكفولين عشر سنين. مكتوبة. مش وعد عالتلفون.»
-- **Franco:** *W shighelna w bda3etna makfoulin 3ashar snin. Maktoube. Mish wa3ed 3al telephone.*
-- **EN:** "And our work and our materials are guaranteed for ten years. In writing. Not a promise over the phone."
+- **AR:** «وشغلنا وبضاعتنا مكفولين عشر سنين.»
+- **Franco:** *W shighelna w bda3etna makfoulin 3ashar snin.*
+- **EN:** "And our work and our materials are guaranteed for ten years."
 
 ---
 
-### SCENE 7 — CTA (0:50 – 0:60)
+### SCENE 7 — CTA · WHATSAPP (0:38 – 0:50)
 
 **VISUAL:** Golden-hour exterior of the shop in Sarba — sign lit, door open, a van with the TrustSpot logo parked outside. Slow push in. Resolve to a full-frame end card: black background, **TrustSpot logo top**, **"Authorized Dealer" + Sika logo bottom**, contact block centred.
 
-**SUPER (end card — hold a full 4 seconds, this is the money frame):**
-> **TrustSpot**
-> 📍 **صربا — فوق ساحة صربا، كسروان**
-> 📞 **70 / 76 / 79 — 10 74 75**
+**SUPER (end card — hold a full 5 seconds, this is the money frame; keep the whole block in the MIDDLE band, Meta covers top ~14% / bottom ~35%):**
+> *(WhatsApp mark, large)* **بعتلنا مسج**
+> **70 10 74 75**
+> 📍 **صربا، فوق ساحة صربا، كسروان**
 > ✉️ **Trustspot.lb@gmail.com**
-> *(bottom strip, small)* **Authorized SIKA Dealer — Kesrwan** + Sika logo
+> *(bottom strip, small)* **Authorized SIKA Dealer, Kesrwan** + Sika logo
+
+⚠️ **Do not double the WhatsApp mark or the number.** The supplied TrustSpot logo artwork already carries a WhatsApp icon and `+961 70 10 74 75` baked in. Either crop the logo to the emblem and let the card draw the mark and number (above), or show the full supplied logo and draw no CTA overlay at all. Never both — see `profile.md` §7.
 
 **VO:**
-- **AR:** «مرقوا علينا — صربا، فوق ساحة صربا. أو دقولنا: سبعين، عشرة، أربعة وسبعين، خمسة وسبعين. TrustSpot — منبني بثقة.»
-- **Franco:** *Merro 3layna — Sarba, fo2 sehet Sarba. Aw do22ulna: sab3in, 3ashra, arb3a w sab3in, khamse w sab3in. TrustSpot — mnibne bi si2a.*
-- **EN:** "Come see us — Sarba, above Sarba square. Or call us: 70 10 74 75. TrustSpot — we build with trust."
+- **AR:** «بعتلنا مسج عالواتساب. سبعين، عشرة، أربعة وسبعين، خمسة وسبعين. أو مرقوا علينا بصربا، فوق ساحة صربا. TrustSpot. منبني بثقة.»
+- **Franco:** *Ba3atlna message 3al WhatsApp. Sab3in, 3ashra, arb3a w sab3in, khamse w sab3in. Aw mer2o 3layna bi Sarba, fo2 se7et Sarba. TrustSpot. Mnibne bi si2a.*
+- **EN:** "Send us a message on WhatsApp. Seventy, ten, seventy-four, seventy-five. Or come see us in Sarba, above Sarba square. TrustSpot, we build with trust."
 
 **FINAL SUPER (0:58, snaps on after the logo settles):**
 > **الثقة إلها عنوان.**
@@ -160,12 +164,12 @@ Same footage, same VO takes — just tighter. Use this as the paid-media / cold-
 
 | Time | Scene | VO (Franco) | Key SUPER |
 |---|---|---|---|
-| 0:00–0:03 | Ceiling leak CU + drip SFX | *Sa2fak 3am ynazz, w enta 3amelto 3azel men sene? Ma tloum el m3allem.* | العزل الغلط بيكلّفك مرتين. |
+| 0:00–0:03 | Ceiling leak CU + drip SFX | *Kell shetwiyye, nafs el 2essa.* | العزل الغلط بيكلّفك مرتين. |
 | 0:03–0:07 | Hollow tile / cracked grout | *Loum el madde yalli n7attet. Btkhallik tedfa3 marrtein.* | المادة الرخيصة أغلى شي. |
 | 0:07–0:13 | Sika shelf push-in + shopfront | *Nehna TrustSpot — akhdin wakalet Sika bi Kesrwan. Sika: sharke Swissriyye, mawad bina2 min aktar min miyyet sene.* | TrustSpot — الوكيل المعتمد لـ SIKA بكسروان |
 | 0:13–0:21 | Job-site montage (shots 1,2,4) | *W mish bass menbi3 — mnishtighil. 3azel, tabliit, PVC, aluminium.* | عزل · تبليط · PVC · ألمنيوم |
-| 0:21–0:26 | Handshake + guarantee card | *Shighelna w bda3etna makfoulin 3ashar snin.* | ١٠ سنين كفالة — عالشغل وعالبضاعة |
-| 0:26–0:30 | End card | *Sarba, fo2 sehet Sarba. 70 10 74 75.* | Full contact block |
+| 0:21–0:26 | Handshake + guarantee card | *Shighelna w bda3etna makfoulin 3ashar snin.* | ١٠ سنين كفالة عالشغل وعالبضاعة |
+| 0:26–0:30 | End card | *Ba3atlna message 3al WhatsApp. Sab3in, 3ashra, arb3a w sab3in, khamse w sab3in.* | Full contact block |
 
 ---
 
